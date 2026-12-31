@@ -21,9 +21,6 @@
 * 🌍 **Multi-Language UI:** Full interface support for English, Russian, and Spanish (`EN` / `RU` / `ES`).
 * ⌨️ **Keyboard Shortcuts:** Fast navigation and tab management hotkeys.
 
-## 📸 Screenshots
-*(Add your screenshots here later, e.g., `![GX Red](screenshots/gx_red.png)`)*
-
 ## 🚀 Installation & Usage
 1. Download the latest build from the **[Releases](https://github.com)** tab.
 2. Run the executable directly, or run the source code using **Python 3.10+**.
