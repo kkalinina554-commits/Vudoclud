@@ -2,7 +2,7 @@
 
 # ☁️ Vudoclud Browser
 
-**Быстрый, легкий и максимально кастомизируемый веб-браузер на Python (`PyQt` / `QtWebEngine`).**
+**Быстрый, легкий и максимально кастомизируемый веб-браузер на Python.**
 
 [![English](https://shields.io)](README.md)
 [![Русский](https://shields.io)](README.ru.md)
