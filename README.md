@@ -2,7 +2,7 @@
 
 # ☁️ Vudoclud Browser
 
-**Fast, lightweight, and deeply customizable web browser built with Python (`PyQt` / `QtWebEngine`).**
+**Fast, lightweight, and deeply customizable web browser built with Python.**
 
 [![English](https://shields.io)](README.md)
 [![Русский](https://shields.io)](README.ru.md)
