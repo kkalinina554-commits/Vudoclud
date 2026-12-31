@@ -22,4 +22,4 @@
 
 ## 🚀 Installation & Usage
 1. Download the latest build from the **[Releases](https://github.com)** tab.
-2. Run the executable directly, or run the source code using **Python 3.10+**.
+2. Run the executable directly, or run the source code using **Python 3.13** (Python version).
