@@ -2,7 +2,7 @@
 
 # ☁️ Vudoclud Browser
 
-**Fast, lightweight, and deeply customizable web browser built with Python.**
+**Fast, lightweight, and deeply customizable web browser.**
 
 [![English](https://shields.io)](README.md)
 [![Русский](https://shields.io)](README.ru.md)
